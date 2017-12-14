@@ -31,4 +31,4 @@ Welcome to the testAndroid wiki!
 
 **效果图:**
 
-![image](https://github.com/zhanglelife/testAndroid/blob/492c3695a0dc3779f8c0fe46dac64709cad33686/hefenweather/gif/demo.gif ) 
+![image](https://github.com/zhanglelife/testAndroid/blob/a61f4a10b56df8ec1d5edd278ec7cc9217a08473/picture/demo.gif ) 
